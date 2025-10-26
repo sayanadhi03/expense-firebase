@@ -5,7 +5,6 @@ import Expense from "./pages/expense-tracker/Expense";
 function App() {
   return (
     <>
-      <h1>Hello</h1>
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Auth />} />
